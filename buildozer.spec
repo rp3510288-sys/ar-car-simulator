@@ -15,6 +15,8 @@ android.minapi = 21
 android.archs = arm64-v8a
 android.accept_sdk_license = True
 android.allow_backup = True
+android.sdk_path = /usr/local/lib/android/sdk
+android.skip_update = True
 
 [buildozer]
 log_level = 2
