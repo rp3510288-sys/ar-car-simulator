@@ -29,6 +29,9 @@ jobs:
           pip install --upgrade pip
           pip install git+https://github.com/kivy/buildozer.git@master cython==0.29.36
 
+      - name: Link Android SDK tools
+        run: |
+          sudo ln -sf /usr/local/lib/android/sdk/cmdline-tools/latest /usr/local/lib/android/sdk/tools
 
       - name: Build APK
         run: |
